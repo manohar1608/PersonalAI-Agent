@@ -1,15 +1,6 @@
-
-# Python virtual environments
-venv/
-.venv/
-
-# API keys and secrets
 .env
-.env.*
-
-# Python cache
+.venv/
+venv/
 __pycache__/
 *.pyc
-
-# VS Code
 .vscode/
